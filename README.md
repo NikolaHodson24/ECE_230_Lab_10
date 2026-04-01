@@ -14,7 +14,7 @@ In this lab, you’ve learned about edge sensitive circuits and explored some of
 ## Names
 
 ## Summary
-
+In this lab we learned how to construct 3 different edge sensitive 
 ## Lab Questions
 
 ### What is difference between edge and level sensitive circuits?
